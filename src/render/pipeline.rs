@@ -215,8 +215,8 @@ impl SpecializedRenderPipeline for TilemapPipeline {
                             operation: BlendOperation::Add,
                         },
                         alpha: BlendComponent {
-                            src_factor: BlendFactor::One,
-                            dst_factor: BlendFactor::One,
+                            src_factor: BlendFactor::SrcAlpha,
+                            dst_factor: BlendFactor::OneMinusSrcAlpha,
                             operation: BlendOperation::Add,
                         },
                     }),
